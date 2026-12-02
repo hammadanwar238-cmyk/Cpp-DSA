@@ -36,6 +36,7 @@ cloud storage of my leetcode DSA questions
 | [0090-subsets-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0118-pascals-triangle](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0118-pascals-triangle) |
+| [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 | [0216-combination-sum-iii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0219-contains-duplicate-ii) |
@@ -71,6 +72,7 @@ cloud storage of my leetcode DSA questions
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0037-sudoku-solver) |
+| [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 ## Dancing Links
 |  |
 | ------- |
@@ -190,6 +192,7 @@ cloud storage of my leetcode DSA questions
 | [0124-binary-tree-maximum-path-sum](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -240,6 +243,7 @@ cloud storage of my leetcode DSA questions
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0404-sum-of-left-leaves) |
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -299,4 +303,8 @@ cloud storage of my leetcode DSA questions
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0173-binary-search-tree-iterator) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
