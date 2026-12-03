@@ -41,6 +41,7 @@ cloud storage of my leetcode DSA questions
 | [0217-contains-duplicate](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0485-max-consecutive-ones](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0485-max-consecutive-ones) |
+| [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Backtracking
 |  |
@@ -73,6 +74,7 @@ cloud storage of my leetcode DSA questions
 | ------- |
 | [0037-sudoku-solver](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0037-sudoku-solver) |
 | [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 ## Dancing Links
 |  |
 | ------- |
@@ -249,6 +251,7 @@ cloud storage of my leetcode DSA questions
 | [0547-number-of-provinces](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 ## Hash Function
 |  |
 | ------- |
