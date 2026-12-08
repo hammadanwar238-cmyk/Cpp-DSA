@@ -44,6 +44,7 @@ cloud storage of my leetcode DSA questions
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Backtracking
 |  |
 | ------- |
@@ -77,6 +78,7 @@ cloud storage of my leetcode DSA questions
 | [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Dancing Links
 |  |
 | ------- |
@@ -208,6 +210,7 @@ cloud storage of my leetcode DSA questions
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -256,6 +259,7 @@ cloud storage of my leetcode DSA questions
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Hash Function
 |  |
 | ------- |
@@ -317,6 +321,7 @@ cloud storage of my leetcode DSA questions
 | ------- |
 | [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
