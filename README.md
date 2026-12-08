@@ -41,6 +41,7 @@ cloud storage of my leetcode DSA questions
 | [0217-contains-duplicate](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0485-max-consecutive-ones](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0485-max-consecutive-ones) |
+| [0542-01-matrix](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -76,6 +77,7 @@ cloud storage of my leetcode DSA questions
 | ------- |
 | [0037-sudoku-solver](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0037-sudoku-solver) |
 | [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
@@ -98,6 +100,7 @@ cloud storage of my leetcode DSA questions
 | [0118-pascals-triangle](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0131-palindrome-partitioning) |
+| [0542-01-matrix](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0542-01-matrix) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -254,6 +257,7 @@ cloud storage of my leetcode DSA questions
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0404-sum-of-left-leaves) |
+| [0542-01-matrix](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
