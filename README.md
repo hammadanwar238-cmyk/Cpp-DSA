@@ -218,6 +218,7 @@ cloud storage of my leetcode DSA questions
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
@@ -270,6 +271,7 @@ cloud storage of my leetcode DSA questions
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 ## Hash Function
@@ -341,13 +343,23 @@ cloud storage of my leetcode DSA questions
 | [0207-course-schedule](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0207-course-schedule) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
