@@ -223,6 +223,7 @@ cloud storage of my leetcode DSA questions
 | [0572-subtree-of-another-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0572-subtree-of-another-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
@@ -278,6 +279,7 @@ cloud storage of my leetcode DSA questions
 | [0547-number-of-provinces](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
@@ -358,6 +360,7 @@ cloud storage of my leetcode DSA questions
 | [0207-course-schedule](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0802-find-eventual-safe-states) |
 ## Topological Sort
 |  |
@@ -380,15 +383,21 @@ cloud storage of my leetcode DSA questions
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1631-path-with-minimum-effort) |
 ## Minimax
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0778-swim-in-rising-water) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
