@@ -50,6 +50,7 @@ cloud storage of my leetcode DSA questions
 | [1020-number-of-enclaves](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1631-path-with-minimum-effort](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/1631-path-with-minimum-effort) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -141,6 +142,7 @@ cloud storage of my leetcode DSA questions
 | ------- |
 | [0202-happy-number](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0258-add-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -149,6 +151,7 @@ cloud storage of my leetcode DSA questions
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0217-contains-duplicate) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -400,4 +403,8 @@ cloud storage of my leetcode DSA questions
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/0743-network-delay-time) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/hammadanwar238-cmyk/Cpp-DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
